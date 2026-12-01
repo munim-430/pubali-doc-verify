@@ -1,6 +1,6 @@
-import NidRecordPage from "@/components/NidRecordPage";
-import { siddikurRahman } from "@/lib/nid";
+import BankCertificatePage from "@/components/BankCertificatePage";
+import { siddikurRahmanCertificate } from "@/lib/certificate";
 
 export default function SiddikurRahmanPage() {
-  return <NidRecordPage record={siddikurRahman} />;
+  return <BankCertificatePage record={siddikurRahmanCertificate} />;
 }
