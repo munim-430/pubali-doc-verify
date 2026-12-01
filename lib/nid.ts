@@ -61,16 +61,16 @@ export const jahangirMridha: NidRecord = {
 };
 
 export const siddikurRahman: NidRecord = {
-  number: "N/A",
-  nameBn: "N/A",
+  number: "2876435252",
+  nameBn: "মোঃ সিদ্দিকুর রহমান",
   nameEn: "Md Siddikur Rahman",
-  fatherBn: "N/A (English: Hazi Mobarak Hossain)",
-  motherBn: "N/A (English: Rahela Khatun)",
-  dateOfBirth: "N/A",
-  placeOfBirth: "N/A",
-  issueDate: "October 6, 2026",
+  fatherBn: "হাজী মোবারক হোসেন",
+  motherBn: "রাহেলা খাতুন",
+  dateOfBirth: "03 - Aug - 1973",
+  placeOfBirth: "Munshiganj",
+  issueDate: "15 Nov 2026",
   addressBn:
-    "N/A (English: Ho:630, Laskarpur, Po:Sheikher Nagar -0, Sreenagar, Munshiganj)",
+    "বাসা/ হোল্ডিংঃ ৬৩০,গ্রাম/ রাস্তাঃ লস্করপুর, ডাকঘরঃ শেখের নগর- ০, শ্রীনগর, মুন্সীগঞ্জ",
   mrz: ["N/A"],
   bankVerifyPath: "/md-siddikur-rahman/bank-verify",
   bankVerifyUrl: DEFAULT_BANK_VERIFY_URL,
