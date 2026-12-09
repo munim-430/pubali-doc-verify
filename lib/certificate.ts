@@ -177,3 +177,21 @@ export const nazmaBegumCertificate: BankCertificateRecord = {
   totalBdt: "৳25,24,213.56",
   totalUsd: "20,256.91",
 };
+
+export const mdRihadulLatuCertificate: BankCertificateRecord = {
+  accountHolderName: "Md Rihadul (Latu)",
+  certificateId: "345426443",
+  date: "02 December, 2026",
+  rows: [
+    {
+      sl: "1",
+      accountNumber: "2117101180100",
+      openDate: "02 December, 2025",
+      accountType: "Savings Bank Account",
+      balanceBdt: "৳25,24,213.56",
+      balanceUsd: "20,256.91",
+    },
+  ],
+  totalBdt: "৳25,24,213.56",
+  totalUsd: "20,256.91",
+};
