@@ -127,12 +127,12 @@ export const mstFerdosiBegumCertificate: BankCertificateRecord = {
 export const bengalTilesAndSanitaryCertificate: BankCertificateRecord = {
   accountHolderName: "Bengal Tiles And Sanitary",
   certificateId: "666322255",
-  date: "01 December, 2026",
+  date: "08 December, 2026",
   rows: [
     {
       sl: "1",
-      accountNumber: "1831901052731",
-      openDate: "29 July, 2026",
+      accountNumber: "618201004165",
+      openDate: "06 December, 2026",
       accountType: "Savings Bank Account",
       balanceBdt: "৳26,04,952.16",
       balanceUsd: "20,881.38",
