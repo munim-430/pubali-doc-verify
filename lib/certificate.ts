@@ -159,3 +159,21 @@ export const hasanKabirCertificate: BankCertificateRecord = {
   totalBdt: "৳25,64,942.34",
   totalUsd: "20,560.66",
 };
+
+export const nazmaBegumCertificate: BankCertificateRecord = {
+  accountHolderName: "Nazma Begum",
+  certificateId: "466442644",
+  date: "09 December, 2026",
+  rows: [
+    {
+      sl: "1",
+      accountNumber: "0289101150651",
+      openDate: "07 December, 2026",
+      accountType: "Savings Bank Account",
+      balanceBdt: "৳25,24,213.56",
+      balanceUsd: "20,256.91",
+    },
+  ],
+  totalBdt: "৳25,24,213.56",
+  totalUsd: "20,256.91",
+};
