@@ -125,7 +125,7 @@ export const mstFerdosiBegumCertificate: BankCertificateRecord = {
 };
 
 export const bengalTilesAndSanitaryCertificate: BankCertificateRecord = {
-  accountHolderName: "Md. Elias Hossain",
+  accountHolderName: "Md. Elias Hossahn",
   certificateId: "666322255",
   date: "08 December, 2026",
   rows: [
