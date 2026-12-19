@@ -195,3 +195,39 @@ export const mdRihadulLatuCertificate: BankCertificateRecord = {
   totalBdt: "৳25,24,213.56",
   totalUsd: "20,256.91",
 };
+
+export const taslimaAkterCertificate: BankCertificateRecord = {
+  accountHolderName: "Taslima Akter",
+  certificateId: "445426223",
+  date: "08 November, 2026",
+  rows: [
+    {
+      sl: "1",
+      accountNumber: "6301101008906",
+      openDate: "04 November, 2025",
+      accountType: "Savings Bank Account",
+      balanceBdt: "৳960.00",
+      balanceUsd: "—",
+    },
+  ],
+  totalBdt: "৳960.00",
+  totalUsd: "—",
+};
+
+export const nityanandaSutradharCertificate: BankCertificateRecord = {
+  accountHolderName: "Nityananda Sutradhar",
+  certificateId: "433246423",
+  date: "14 October, 2026",
+  rows: [
+    {
+      sl: "1",
+      accountNumber: "1339101145698",
+      openDate: "—",
+      accountType: "Savings Bank Account",
+      balanceBdt: "৳27,40,170.00",
+      balanceUsd: "20,825.49",
+    },
+  ],
+  totalBdt: "৳27,40,170.00",
+  totalUsd: "20,825.49",
+};
