@@ -222,12 +222,12 @@ export const nityanandaSutradharCertificate: BankCertificateRecord = {
     {
       sl: "1",
       accountNumber: "1339101145698",
-      openDate: "—",
+      openDate: "09 March, 2025",
       accountType: "Savings Bank Account",
-      balanceBdt: "৳27,40,170.00",
-      balanceUsd: "20,825.49",
+      balanceBdt: "৳26,66,382.79",
+      balanceUsd: "21,382.38",
     },
   ],
-  totalBdt: "৳27,40,170.00",
-  totalUsd: "20,825.49",
+  totalBdt: "৳26,66,382.79",
+  totalUsd: "21,382.38",
 };
