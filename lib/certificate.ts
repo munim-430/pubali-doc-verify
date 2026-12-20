@@ -217,7 +217,7 @@ export const taslimaAkterCertificate: BankCertificateRecord = {
 export const nityanandaSutradharCertificate: BankCertificateRecord = {
   accountHolderName: "Nityananda Sutradhar",
   certificateId: "433246423",
-  date: "14 October, 2026",
+  date: "15 December, 2026",
   rows: [
     {
       sl: "1",
