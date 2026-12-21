@@ -199,19 +199,19 @@ export const mdRihadulLatuCertificate: BankCertificateRecord = {
 export const taslimaAkterCertificate: BankCertificateRecord = {
   accountHolderName: "Taslima Akter",
   certificateId: "445426223",
-  date: "08 November, 2026",
+  date: "14 December, 2026",
   rows: [
     {
       sl: "1",
       accountNumber: "6301101008906",
       openDate: "04 November, 2025",
       accountType: "Savings Bank Account",
-      balanceBdt: "৳960.00",
-      balanceUsd: "—",
+      balanceBdt: "৳26,06,782.42",
+      balanceUsd: "20,904.43",
     },
   ],
-  totalBdt: "৳960.00",
-  totalUsd: "—",
+  totalBdt: "৳26,06,782.42",
+  totalUsd: "20,904.43",
 };
 
 export const nityanandaSutradharCertificate: BankCertificateRecord = {
