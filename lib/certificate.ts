@@ -235,7 +235,7 @@ export const nityanandaSutradharCertificate: BankCertificateRecord = {
 export const mdJahangirAlomCertificate: BankCertificateRecord = {
   accountHolderName: "Md Jahangir Alom",
   certificateId: "424634664",
-  date: "03 November, 2026",
+  date: "17 December, 2026",
   rows: [
     {
       sl: "1",
@@ -243,9 +243,9 @@ export const mdJahangirAlomCertificate: BankCertificateRecord = {
       openDate: "27 September, 2025",
       accountType: "Savings Bank Account",
       balanceBdt: "৳26,32,300.57",
-      balanceUsd: "21,170.18",
+      balanceUsd: "21,109.07",
     },
   ],
   totalBdt: "৳26,32,300.57",
-  totalUsd: "21,170.18",
+  totalUsd: "21,109.07",
 };
