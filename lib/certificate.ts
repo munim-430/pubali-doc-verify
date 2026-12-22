@@ -231,3 +231,21 @@ export const nityanandaSutradharCertificate: BankCertificateRecord = {
   totalBdt: "৳26,66,382.79",
   totalUsd: "21,382.38",
 };
+
+export const mdJahangirAlomCertificate: BankCertificateRecord = {
+  accountHolderName: "Md Jahangir Alom",
+  certificateId: "424634664",
+  date: "03 November, 2026",
+  rows: [
+    {
+      sl: "1",
+      accountNumber: "0841101247967",
+      openDate: "27 September, 2025",
+      accountType: "Savings Bank Account",
+      balanceBdt: "৳26,32,300.57",
+      balanceUsd: "21,170.18",
+    },
+  ],
+  totalBdt: "৳26,32,300.57",
+  totalUsd: "21,170.18",
+};
